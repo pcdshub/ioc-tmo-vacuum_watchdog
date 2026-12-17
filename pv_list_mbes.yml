@@ -1,0 +1,57 @@
+- name: Turbo IP1 03
+  pv: PA1K4:IP1:PTM:03:STATE_RBV
+  state: RUNNING
+- name: Turbo IP1 02
+  pv: PA1K4:IP1:PTM:02:STATE_RBV
+  state: RUNNING
+- name: Turbo IP1 01
+  pv: PA1K4:IP1:PTM:01:STATE_RBV
+  state: RUNNING
+- name: Turbo IM4K4
+  pv: IM4K4:PPM:PTM:01:STATE_RBV
+  state: RUNNING
+- name: Turbo LI1K4 02
+  pv: LI1K4:IP1:PTM:01:STATE_RBV
+  state: RUNNING
+- name: Turbo LI3K4 01
+  pv: LI3K4:IP1:OUT:PTM:01:STATE_RBV
+  state: RUNNING
+- name: Turbo TM1K4 01
+  pv: TM1K4:PTM:01:STATE_RBV
+  state: RUNNING
+- name: Turbo IM5k4
+  pv: IM5K4:PPM:PTM:01:STATE_RBV
+  state: RUNNING
+- name: MBES Main 01
+  pv: MBES:MAIN:PTM:01:STATE_RBV
+  state: RUNNING
+- name: MBES Main 02
+  pv: MBES:MAIN:PTM:02:STATE_RBV
+  state: RUNNING
+- name: MBES Main 03
+  pv: MBES:MAIN:PTM:03:STATE_RBV
+  state: RUNNING
+- name: MBES Main 04
+  pv: MBES:MAIN:PTM:04:STATE_RBV
+  state: RUNNING
+- name: MBES Main 05
+  pv: MBES:MAIN:PTM:05:STATE_RBV
+  state: RUNNING
+- name: MBES Main 05
+  pv: MBES:MAIN:PTM:05:STATE_RBV
+  state: RUNNING
+- name: MBES Catcher
+  pv: MBES:CAT:PTM:01:STATE_RBV
+  state: RUNNING
+- name: MBES GJ2 01
+  pv: MBES:GJ2:PTM:01:STATE_RBV
+  state: RUNNING
+- name: MBES GJ2 02
+  pv: MBES:GJ2:PTM:02:STATE_RBV
+  state: RUNNING
+- name: MBES GJ2 03
+  pv: MBES:GJ2:PTM:03:STATE_RBV
+  state: RUNNING
+- name: MBES GJ2 04
+  pv: MBES:GJ2:PTM:04:STATE_RBV
+  state: RUNNING

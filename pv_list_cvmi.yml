@@ -1,0 +1,48 @@
+- name: Turbo IP1 03
+  pv: PA1K4:IP1:PTM:03:STATE_RBV
+  state: RUNNING
+- name: Turbo IP1 02
+  pv: PA1K4:IP1:PTM:02:STATE_RBV
+  state: RUNNING
+- name: Turbo IP1 01
+  pv: PA1K4:IP1:PTM:01:STATE_RBV
+  state: RUNNING
+- name: Turbo IM4K4
+  pv: IM4K4:PPM:PTM:01:STATE_RBV
+  state: RUNNING
+- name: Turbo LI1K4 02
+  pv: LI1K4:IP1:PTM:01:STATE_RBV
+  state: RUNNING
+- name: Turbo LI3K4 01
+  pv: LI3K4:IP1:OUT:PTM:01:STATE_RBV
+  state: RUNNING
+- name: Turbo TM1K4 01
+  pv: TM1K4:PTM:01:STATE_RBV
+  state: RUNNING
+- name: Turbo IP1 02
+  pv: IM5K4:PPM:PTM:01:STATE_RBV
+  state: RUNNING
+#- name: Turbo CVMI Rough 01
+#  pv: CVMI:ROUGH:PTM:01:STATE_RBV
+#  state: RUNNING
+#- name: Turbo Catcher 01
+#  pv: CVMI:CATCH:PTM:01:STATE_RBV
+#  state: RUNNING
+#- name: Gas Jet 01
+#  pv: CVMI:GJ:PTM:01:STATE_RBV
+#  state: RUNNING
+#- name: Gas Jet 02
+#  pv: CVMI:GJ:PTM:02:STATE_RBV
+#  state: RUNNING
+#- name: Gas Jet 03
+#  pv: CVMI:GJ:PTM:03:STATE_RBV
+#  state: RUNNING
+#- name: Gas Jet 04
+#  pv: CVMI:GJ:PTM:04:STATE_RBV
+#  state: RUNNING
+# name: KTOF 01
+#  pv: CVMI:KTOF:PTM:01:STATE_RBV
+#  state: RUNNING
+# name: KTOF 02
+#  pv: CVMI:KTOF:PTM:02:STATE_RBV
+#  state: RUNNING
