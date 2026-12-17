@@ -1,0 +1,19 @@
+name: Pre-commit Checks
+
+# A Default, minimal CI job that runs pre-commit.
+# If you want to add more checks, see example configs in https://github.com/pcdshub/pcds-ci-helpers/tree/master
+
+on:
+  push:
+    branches:
+      - "master"
+    tags:
+      - "v*"
+  pull_request:
+
+jobs:
+  # Checks the pre-commit rules. Configure this by editing .pre-commit-config.yaml in your repo.
+  pre-commit:
+    permissions:
+      contents: read
+    uses: pcdshub/pcds-ci-helpers/.github/workflows/pre-commit.yml@9056140f6458a710e7ef4823d9f65fe5d8c32f45

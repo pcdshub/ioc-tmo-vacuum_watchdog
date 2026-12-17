@@ -1,0 +1,18 @@
+## General Ignores
+# Core dumps
+core.*
+# Linux: https://github.com/github/gitignore/blob/main/Global/Linux.gitignore
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+nohup.out
+
+## Project-specific Ignores
+# TODO: fill these in for your project
+# See https://github.com/github/gitignore for helpful resources
+
+## Text editor, IDE ignores
+# Put relevant editor/IDE ignores in your global ignore file!
+# ~/.config/git/ignore
